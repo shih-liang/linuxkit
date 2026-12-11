@@ -1073,7 +1073,7 @@ static int stage_session_artifact(
             logmsg("downloaded compositor is outdated: rebuild the matching NativePipe guest components");
             errno = ENOEXEC; rc = -1;
         } else if (np_run(check) != 0) {
-            logmsg("new compositor cannot load its runtime libraries; install the distribution's GLib/GIO, GdkPixbuf and librsvg packages before updating");
+            logmsg("new compositor cannot load its runtime libraries; install the distribution's GLib/GIO and GdkPixbuf packages before updating");
             errno = ENOEXEC; rc = -1;
         }
     }
